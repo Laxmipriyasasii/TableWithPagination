@@ -1,0 +1,22 @@
+.tablecontainer{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.table{
+    width: 800px;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.page-navi:disabled{
+   border: none !important;
+   color:rgb(206, 201, 201) !important
+}
+.page-navi{
+    color:black !important;
+    transition: none !important;
+}
+.page-navi:focus {
+  outline: none !important;  
+ 
+}
